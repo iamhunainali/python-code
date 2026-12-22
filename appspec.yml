@@ -1,12 +1,8 @@
-version: 0.0
-os: linux
-
 hooks:
   ApplicationStop:
     - location: stop_container.sh
       timeout: 300
       runas: root
-
   ApplicationStart:
     - location: start_container.sh
       timeout: 300
